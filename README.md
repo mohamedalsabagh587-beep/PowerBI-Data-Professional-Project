@@ -1,6 +1,10 @@
 # PowerBI-Data-Professional-Project
 
-End-to-end Power BI data analysis project exploring a global survey of data professionals, featuring Power Query data cleaning and interactive dashboards.
+## Projects in This Repository
+
+1. **[AdventureWorks2022 Sales, Pricing & Discount Analysis](./adventureworks_sales_analysis)** — End-to-end SQL Server (`T-SQL`) & Power BI dashboard analyzing top products by revenue, product color vs. unit margin, and discount impact on order quantity.
+2. **[Data Professional Survey Dashboard](./data_professional_survey_project)** — Power BI dashboard exploring salaries, demographics, and programming language preferences from a global data survey.
+
 
 ## 📊 Data Professional Survey Dashboard (Power BI Project)
 
